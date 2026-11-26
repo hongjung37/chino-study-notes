@@ -1,0 +1,50 @@
+/* VS Code Markdown Preview styling for Chino Die-Cut Stickers */
+.markdown-body blockquote {
+  background: rgba(74, 124, 232, 0.06);
+  border-left: 4px solid #4a7ce8;
+  border-radius: 0 12px 12px 0;
+  padding: 12px 16px;
+  margin: 16px 0;
+}
+
+.markdown-body blockquote img[alt^="chino:"],
+.markdown-body blockquote img[alt^="chino-sticker:"] {
+  float: left;
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  margin: -6px 14px 4px -6px;
+  background: transparent;
+  border: none;
+  filter:
+    drop-shadow(1.5px 0 0 rgba(255, 255, 255, 0.95))
+    drop-shadow(-1.5px 0 0 rgba(255, 255, 255, 0.95))
+    drop-shadow(0 1.5px 0 rgba(255, 255, 255, 0.95))
+    drop-shadow(0 -1.5px 0 rgba(255, 255, 255, 0.95))
+    drop-shadow(0 4px 8px rgba(0, 0, 0, 0.16));
+  transform: rotate(-3deg);
+}
+
+.markdown-body blockquote img[alt^="chino-sticker:"] {
+  float: right;
+  margin: -4px 0 4px 14px;
+  transform: rotate(3deg);
+}
+
+.markdown-body blockquote::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.markdown-body details {
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 8px 0 12px;
+}
+
+.markdown-body details summary {
+  cursor: pointer;
+  font-weight: 600;
+}

@@ -1,0 +1,19 @@
+# Copyrighted character images (add your own PNGs locally; see CHINO/README.md)
+CHINO/*.png
+CHINO/*.jpg
+CHINO/*.jpeg
+CHINO/*.webp
+CHINO/*.gif
+
+# Personal lecture PDFs & generated course notes (keep only sample guide)
+materials/*
+!materials/.gitkeep
+notes/*
+!notes/sample_chino_guide.md
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+desktop.ini
